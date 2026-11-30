@@ -2,3 +2,5 @@
 *.mp3
 *.zip
 .env
+__pycache__/
+*.pyc
