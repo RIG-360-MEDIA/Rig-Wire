@@ -1,0 +1,11 @@
+import sys
+def ok(m): print(m, flush=True)
+ok("start")
+import torch; ok("torch %s" % torch.__version__)
+import transformers; ok("transformers %s" % transformers.__version__)
+import diffusers; ok("diffusers ok")
+import vibevoice; ok("vibevoice pkg ok")
+from vibevoice.modular import modeling_vibevoice; ok("modeling_vibevoice ok")
+from vibevoice.modular.modeling_vibevoice_inference import VibeVoiceForConditionalGenerationInference; ok("inference cls ok")
+from vibevoice.processor.vibevoice_processor import VibeVoiceProcessor; ok("processor ok")
+ok("ALL OK")

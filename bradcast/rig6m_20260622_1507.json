@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-06-22T15:07:37.639274+05:30",
+  "broadcast_id": "rig6m_20260622_1507",
+  "format": "6min",
+  "anchor": "Rohit Gandhi",
+  "hook": "China's Ministry of Commerce has added 10 U.S. entities including Aveox and Ball Aerospace to its export control list, effective immediately.",
+  "time_ist": "3:07 PM IST",
+  "time_gmt": "9:37 AM GMT",
+  "time_est": "4:37 AM EST",
+  "headlines": [
+    "China adds 10 U.S. entities to export control list over national security concerns.",
+    "Hong Kong debuts first robot-run convenience store, marking a new era in retail.",
+    "West Bengal budget prioritizes greenfield airport and rooftop solar projects."
+  ],
+  "stories": [
+    {
+      "article_id": "2f33435b-40f7-4ffd-8001-65260a347830",
+      "category": "WORLD",
+      "geo": "China",
+      "original_title": "China places 10 U.S. entities on export control list",
+      "headline_line": "China places 10 U.S. entities on export control list",
+      "scene": "China’s Ministry of Commerce announced on Monday that it has added 10 U.S. entities to its export control list. The move, effective immediately, cites the need to safeguard national security and fulfi",
+      "context": "",
+      "turn": "",
+      "implication": "",
+      "signpost": "More ahead — stay with us."
+    },
+    {
+      "article_id": "b7e1cddc-a8ca-4bb0-8ca0-a09d68438bcb",
+      "category": "TECHNOLOGY",
+      "geo": "Hong Kong",
+      "original_title": "Hong Kong Opens First Humanoid Robot-Run Convenience Store",
+      "headline_line": "Hong Kong Opens First Humanoid Robot-Run Convenience Store",
+      "scene": "A 24-hour convenience store has opened on Hong Kong’s Hung Hom waterfront with no human employees, run entirely by a single humanoid robot named Xiao Gai. The South China Morning Post reports it marks",
+      "context": "",
+      "turn": "",
+      "implication": "",
+      "signpost": "More ahead — stay with us."
+    },
+    {
+      "article_id": "e943e35f-c840-4a46-b986-ee8afc547348",
+      "category": "GOVERNANCE",
+      "geo": "West Bengal",
+      "original_title": "West Bengal Budget: Focus on Greenfield Airport near Kalyani and Rooftop Solar Initiatives",
+      "headline_line": "West Bengal Budget: Focus on Greenfield Airport near Kalyani and Rooftop Solar Initiatives",
+      "scene": "West Bengal Budget: Madrasa Funding Cut by Half, 33% Reservation for Women\n\nWest Bengal's newly formed BJP government's Finance Minister Suvendu Adhikari's deputy Suvendu Adhikari's deputy Suvendu Adh",
+      "context": "",
+      "turn": "",
+      "implication": "",
+      "signpost": "More ahead — stay with us."
+    }
+  ],
+  "close": "China blacklisted ten US firms for exports. Hong Kong debuted a store run by robots. West Bengal's budget highlights a new airport and solar push. Don't just be informed — be ahead."
+}
